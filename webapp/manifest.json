@@ -66,9 +66,12 @@
             "i18n": {
                 "type": "sap.ui.model.resource.ResourceModel",
                 "settings": {
-                    "bundleName": "<...>"
+                    "bundleName": "sap.training.exc.i18n.i18n",
+                    "supportedLocales": [""],
+                    "fallbackLocale": ""
                 }
             },
+            
             "ODataModel": {
                 "dataSource": "<...>",
                 "settings": {
@@ -77,8 +80,10 @@
                     "autoExpandSelect": true,
                     "earlyRequests": true
                 }
-            }
+            },
+            "": { "type": "sap.ui.model.json.JSONModel", "uri": "model/data.json"}
         },
+        "handleValidation": true,
         "resources": {
             "css": [
                 {
